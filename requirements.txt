@@ -1,0 +1,7 @@
+pymupdf
+google-generativeai
+python-dotenv
+streamlit
+pandas
+markdown
+xhtml2pdf
